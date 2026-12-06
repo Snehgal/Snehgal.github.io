@@ -147,6 +147,33 @@ p:last-child { margin-bottom: 0; }
 }
 .lede-sub { color: var(--ink-2); max-width: var(--measure); }
 
+.hero-top {
+  display: grid;
+  grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+  gap: 2rem clamp(2rem, 5vw, 5rem);
+  align-items: end;
+}
+
+/* "Now" box: what I'm doing at the moment */
+.now {
+  border-top: 1px solid var(--ink);
+  padding-top: .85rem;
+}
+.now-head {
+  display: flex; justify-content: space-between; align-items: baseline;
+  font-family: var(--sans);
+  font-size: 1rem;
+  margin: 0 0 .25rem;
+}
+.now-head span:first-child { font-weight: 600; }
+.now-date { color: var(--ink-2); }
+.now ul { list-style: none; margin: 0; padding: 0; }
+.now li {
+  padding: .7rem 0;
+  border-bottom: 1px solid var(--rule);
+  line-height: 1.4;
+}
+
 .interests-title {
   font-size: var(--h2);
   margin: clamp(3rem, 6vw, 4.5rem) 0 0;
@@ -355,6 +382,8 @@ p:last-child { margin-bottom: 0; }
   .interests li { padding-block: 1.25rem; border-bottom: 1px solid var(--rule); }
   .interests li:last-child { border-bottom: 0; }
   .interests p { max-width: var(--measure); }
+  .hero-top { grid-template-columns: minmax(0, 1fr); }
+  .now { max-width: 30rem; }
   .section { grid-template-columns: minmax(0, 1fr); }
   .section--untitled > .section-body { grid-column: auto; }
   .section-title { position: static; margin-bottom: .75rem; }
