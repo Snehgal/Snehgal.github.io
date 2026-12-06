@@ -286,6 +286,66 @@ p:last-child { margin-bottom: 0; }
   margin-bottom: .75rem;
 }
 
+/* ---------- under the hood: attention viewer ---------- */
+
+.section-body.probe { max-width: 58rem; }
+.probe-intro { max-width: var(--measure); margin-bottom: 1.75rem; }
+
+.probe-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 26rem) minmax(0, 1fr);
+  gap: 1.5rem clamp(1.5rem, 3vw, 2.5rem);
+  align-items: start;
+}
+#probe-canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 3px;
+  cursor: crosshair;
+  touch-action: manipulation;
+}
+#probe-canvas:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.probe-controls { font-family: var(--sans); font-size: 1rem; }
+.probe-label { margin: 0 0 .5rem; }
+.probe-label span { font-weight: 600; font-variant-numeric: tabular-nums; }
+.probe-controls input[type="range"] { width: 100%; margin: 0; accent-color: var(--accent); }
+.probe-scale {
+  display: flex; justify-content: space-between;
+  color: var(--ink-2);
+  margin-top: .25rem;
+}
+.probe-readout { margin: 1.5rem 0 1rem; }
+.probe-readout span { font-weight: 600; }
+.probe-play {
+  font: inherit;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  padding: .55rem 1rem;
+  cursor: pointer;
+  transition: background-color .15s ease, color .15s ease;
+}
+.probe-play:hover { background: var(--ink); color: var(--paper); }
+.probe-play:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.probe-figure { margin: 0; }
+.probe-note {
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--ink-2);
+  margin-top: .75rem;
+}
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
 /* ---------- responsive ---------- */
 
 @media (max-width: 960px) {
@@ -295,6 +355,8 @@ p:last-child { margin-bottom: 0; }
   .interests p { max-width: var(--measure); }
   .section { grid-template-columns: minmax(0, 1fr); }
   .section-title { position: static; margin-bottom: .75rem; }
+  .probe-grid { grid-template-columns: minmax(0, 1fr); }
+  .probe-figure, .probe-controls { max-width: 26rem; }
 }
 
 @media (max-width: 640px) {
