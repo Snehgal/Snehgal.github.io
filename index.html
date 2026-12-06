@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chirag Sehgal</title>
+  <meta name="description" content="Chirag Sehgal is a Computer Science undergraduate at IIIT-Delhi researching flow matching, test-time steering of frozen generators, and complex-valued neural networks.">
+  <meta property="og:title" content="Chirag Sehgal">
+  <meta property="og:description" content="Computer Science undergraduate at IIIT-Delhi researching flow matching, test-time steering of frozen generators, and complex-valued networks.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://snehgal.github.io/">
+  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141312" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="./" aria-current="page">Chirag Sehgal</a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#publications">Papers</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="Chirag_Sehgal_CV.pdf">CV</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="intro-title">
+      <div class="hero-text">
+        <h1 id="intro-title">Chirag Sehgal</h1>
+        <p class="lede">
+          I am a final-year Computer Science undergraduate at IIIT-Delhi working on
+          generative models: how they transport probability mass while sampling, and how
+          a frozen model can be steered at inference time instead of being retrained.
+        </p>
+        <p class="lede-sub">
+          Most recently I was a research intern at Adobe’s Media and Data Science
+          Research lab (MDSR), where that work became an AAAI&nbsp;2027 paper.
+        </p>
+
+        <h2 class="interests-title">Research interests</h2>
+        <ol class="interests">
+          <li>
+            <h3>Dynamics of generative models</h3>
+            <p>Flow matching and diffusion viewed as transport: posterior moments along the
+              probability path, target drift, and the point at which a trajectory commits to a mode.</p>
+          </li>
+          <li>
+            <h3>Test-time steering</h3>
+            <p>Improving frozen vision-language generators at inference time without retraining
+              them, using adversarial perturbations as a steering signal optimised with
+              reinforcement learning.</p>
+          </li>
+          <li>
+            <h3>Complex-valued representations</h3>
+            <p>Complex-valued networks and phase–amplitude encodings for vision, especially
+              synthetic-aperture sonar, where the raw data is complex and phase holds information
+              that magnitude-only models discard.</p>
+          </li>
+        </ol>
+      </div>
+
+      <figure class="hero-figure">
+        <canvas id="flow" role="img" tabindex="0"
+          aria-label="Animation: particles flow from a Gaussian at the centre to eight clusters arranged in a ring, changing colour once each one has committed to a cluster. Click or press Enter to draw a new sample."></canvas>
+        <figcaption>
+          Flow-matching paths from 𝒩(0,&thinsp;I) to an eight-mode mixture under the exact
+          closed-form marginal velocity. A path changes colour once its most likely mode reaches
+          posterior probability 0.9. Click to resample.
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="publications" class="section wrap" aria-labelledby="pub-title">
+      <h2 id="pub-title" class="section-title">Publications</h2>
+      <div class="section-body">
+        <article class="row">
+          <p class="when"><span class="venue">AAAI 2027</span> <br>Main Track</p>
+          <div>
+            <h3 class="row-title">
+              <a href="https://testar.chirag17sehgal.workers.dev/">Steer, Don’t Retrain: Test-Time Aesthetic Refinement of Frozen Vision-Language Layout Generators</a>
+            </h3>
+            <p class="authors"><strong>Chirag Sehgal</strong>, Nikitha SR, Aradhya Neeraj Mathur, Mayur Hemani, Mausoom Sarkar</p>
+            <p class="links"><a href="https://testar.chirag17sehgal.workers.dev/">Project page</a></p>
+          </div>
+        </article>
+
+        <article class="row">
+          <p class="when"><span class="venue">Under review</span></p>
+          <div>
+            <h3 class="row-title">When Does a Flow Commit? Posterior Moments and Target Drift in Flow Matching</h3>
+            <p class="authors"><strong>Chirag Sehgal</strong>, Ishaan Shekhar, Jainendra Shukla</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section wrap" aria-labelledby="exp-title">
+      <h2 id="exp-title" class="section-title">Experience</h2>
+      <div class="section-body">
+        <article class="row">
+          <p class="when">May – Jun 2026</p>
+          <div>
+            <h3 class="row-title">Research Intern, <a href="https://adobe.mdsr.live/">Adobe MDSR</a></h3>
+            <p class="with">Mentors: Nikitha SR, Aradhya Mathur, Mayur Hemani</p>
+            <p>Built a test-time refinement framework for layout-generation models. Adversarial
+              perturbations act as a steering mechanism, optimised with reinforcement learning,
+              so a frozen generator produces better layouts without retraining.</p>
+          </div>
+        </article>
+
+        <article class="row">
+          <p class="when">May 2025 – May 2026</p>
+          <div>
+            <h3 class="row-title">ML Research Intern, IIIT-Delhi</h3>
+            <p class="with">Advisor: Dr. Anubha Gupta</p>
+            <p>Benchmarked complex-valued against real-valued CNNs on CIFAR-10 and FashionMNIST,
+              with up to 95.70% test accuracy. Designed custom complex encodings and extended the
+              framework to sonar image segmentation on a SegFormer backbone.</p>
+          </div>
+        </article>
+
+        <article class="row">
+          <p class="when">Sep 2025 – May 2026</p>
+          <div>
+            <h3 class="row-title">ML Engineer Intern, <a href="https://www.edmo.education/">Edmo</a></h3>
+            <p class="with">Mentor: Shikhar Sharma</p>
+            <p>Recommendation systems, OCR pipelines, and open-source LLMs for multi-modal,
+              task-specific data collection at Edmo, an education startup.</p>
+          </div>
+        </article>
+
+        <article class="row">
+          <p class="when">May 2024 – Jun 2025</p>
+          <div>
+            <h3 class="row-title">Applied Research Intern, ECE Labs, IIIT-Delhi</h3>
+            <p class="with">Advisor: Dr. Rahul Gupta</p>
+            <p>A real-time IoT feedback system for lab sessions on ESP8266 and Arduino over
+              WebSockets, with a Node.js and MongoDB backend. Cut communication delay from
+              2&nbsp;ms to 0.1&nbsp;ms.</p>
+          </div>
+        </article>
+
+        <article class="row">
+          <p class="when">Jun – Jul 2024</p>
+          <div>
+            <h3 class="row-title">Research Associate, Federation of Indian Industry</h3>
+            <p class="with">Advisor: Dr. Shailendra Vyas</p>
+            <p>Policy research on sustainable climate practice and government schemes for
+              MSMEs and startups. Wrote four issue briefs and ran the weekly research meetings.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="section wrap" aria-labelledby="edu-title">
+      <h2 id="edu-title" class="section-title">Education</h2>
+      <div class="section-body">
+        <article class="row">
+          <p class="when">2023 – 2027 <br>(expected)</p>
+          <div>
+            <h3 class="row-title">B.Tech in Computer Science, IIIT-Delhi</h3>
+            <p class="with">CGPA 9.05 / 10</p>
+            <ul class="plain">
+              <li>Dean’s List for academic performance, 2023–24 and 2024–25</li>
+              <li>Dean’s List for Best Teaching Assistant, Analysis &amp; Design of Algorithms, 2025–26</li>
+            </ul>
+            <p class="coursework">Coursework includes Theories of Deep Learning, Statistical Machine Learning,
+              Natural Language Processing, Robotics, Applied Cryptography and Operating Systems.</p>
+          </div>
+        </article>
+
+        <article class="row">
+          <p class="when">2023 – now</p>
+          <div>
+            <h3 class="row-title">Activities</h3>
+            <p>Coordinator of Zero-Sum Society, the game theory club at IIIT-Delhi (2026–27).
+              Editor-in-Chief of Samanvay’26 MUN. Core member of the debate, design and finance clubs.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section wrap" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="section-title">Contact</h2>
+      <div class="section-body">
+        <p class="contact-lead">Email is the best way to reach me. I am happy to talk about
+          research, collaborations and open positions.</p>
+        <dl class="contact-list">
+          <div>
+            <dt>Institute</dt>
+            <dd><a href="mailto:chirag23176@iiitd.ac.in">chirag23176@iiitd.ac.in</a></dd>
+          </div>
+          <div>
+            <dt>Personal</dt>
+            <dd><a href="mailto:chirag17sehgal@gmail.com">chirag17sehgal@gmail.com</a></dd>
+          </div>
+          <div>
+            <dt>Profiles</dt>
+            <dd>
+              <a href="https://linkedin.com/in/csehgalofficial">LinkedIn</a>
+              <span aria-hidden="true">·</span>
+              <a href="https://github.com/Snehgal">GitHub</a>
+              <span aria-hidden="true">·</span>
+              <a href="Chirag_Sehgal_CV.pdf">CV (PDF)</a>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>© 2026 Chirag Sehgal · New Delhi</p>
+    <p>Updated December 2026</p>
+  </footer>
+
+  <script src="assets/flow.js" defer></script>
+</body>
+</html>

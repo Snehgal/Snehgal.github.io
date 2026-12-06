@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · Chirag Sehgal</title>
+  <meta name="description" content="Projects by Chirag Sehgal: complex-valued neural networks, machine learning libraries, graph-based edge detection, an OS simulator and more.">
+  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141312" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="./">Chirag Sehgal</a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="./#publications">Papers</a></li>
+          <li><a href="./#experience">Experience</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="Chirag_Sehgal_CV.pdf">CV</a></li>
+          <li><a href="./#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head wrap">
+      <h1>Projects</h1>
+      <p class="lede">Research code and course projects, newest first. Code for each is on
+        <a href="https://github.com/Snehgal">GitHub</a>.</p>
+    </section>
+
+    <section class="section section--single wrap" aria-label="Project list">
+      <div class="section-body projects">
+
+        <article class="row project">
+          <p class="when">May 2025 – May 2026</p>
+          <div>
+            <h2 class="row-title"><a href="https://github.com/Snehgal/ComplexNeuralNetworks">Complex-Valued Neural Networks</a></h2>
+            <p class="stack">PyTorch · Superpixels · SONAR (SASSED) · advised by Dr. Anubha Gupta</p>
+            <p>Benchmarked real- against complex-valued CNNs (a custom CNN and ResNet-18) on
+              FashionMNIST and CIFAR-10, with up to 95.70% test accuracy. Compared phase–amplitude,
+              RGB-to-complex and gradient encodings to see where the complex representation actually
+              helps. The work extends to UNet, LadderNet and self-supervised models on
+              synthetic-aperture sonar imagery using superpixel methods.</p>
+            <p class="links"><a href="https://github.com/Snehgal/ComplexNeuralNetworks">Code</a></p>
+          </div>
+        </article>
+
+        <article class="row project">
+          <p class="when">Feb – Jun 2025</p>
+          <div>
+            <h2 class="row-title">Machine Learning Libraries</h2>
+            <p class="stack">NumPy · PyTorch · advised by Dr. A.V. Subramanyam and Vishal Kumar</p>
+            <p>Two Python libraries, one for classical statistical ML and one for deep learning. The
+              first implements decision trees and random forests, with Gini-impurity splits in
+              O(n&nbsp;log&nbsp;n) and 25% lower error from ensembling. The second is a modular PyTorch
+              framework for 1-D audio with ResNet-18 to ResNet-101 backbones, reaching up to 80.9%
+              accuracy on SpeechCommandsV2 with triplet loss and cosine schedules. Both are benchmarked
+              across eight training configurations.</p>
+            <p class="links">
+              <a href="https://github.com/Snehgal/StatisticalML-Paradigms">Statistical ML code</a>
+              <a href="https://github.com/Snehgal/LearningParadigmsLibrary">Deep learning code</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="row project">
+          <p class="when">Oct 2024 – Mar 2025</p>
+          <div>
+            <h2 class="row-title"><a href="https://github.com/Snehgal/BFS-EdgeDetection">Edge Detection with Graph Traversal</a></h2>
+            <p class="stack">Python · OpenCV · Graph algorithms · advised by Dr. Bapi Chatterjee</p>
+            <p>Edge detection for hand-drawn sketches treated as a graph problem: BFS and DFS
+              traversal over binary matrices instead of convolution. Runs in linear time with no
+              convolution kernels, and reached 80% accuracy on a set of 10+ hand-drawn test images.</p>
+            <p class="links">
+              <a href="https://github.com/Snehgal/BFS-EdgeDetection/blob/main/EdgeDetectionUsingGraphs.pdf">Paper</a>
+              <a href="https://github.com/Snehgal/BFS-EdgeDetection">Code</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="row project">
+          <p class="when">Sep – Nov 2024</p>
+          <div>
+            <h2 class="row-title"><a href="https://github.com/Snehgal/AngryBirds">Angry Birds Clone</a></h2>
+            <p class="stack">Java · LibGDX · Box2D · JUnit · advised by Dr. Arun Balaji Buduru</p>
+            <p>A slingshot physics game with Box2D collisions and terrain, special bird abilities,
+              randomised levels, a Halloween mode and save states via serialisation. Physics
+              behaviour is covered by JUnit tests, and object-oriented design keeps new birds and
+              levels easy to add.</p>
+            <p class="links"><a href="https://github.com/Snehgal/AngryBirds">Code</a></p>
+          </div>
+        </article>
+
+        <article class="row project">
+          <p class="when">Aug – Nov 2024</p>
+          <div>
+            <h2 class="row-title">Linux-like OS Simulator</h2>
+            <p class="stack">C · Pthreads · GCC · GDB · advised by Dr. Vivek Kumar</p>
+            <p>A small Linux-style kernel simulation with custom system calls, memory paging, program
+              loaders, interrupt handling, and a shell that schedules processes with Round Robin and a
+              multilevel feedback queue. Stress-tested on multi-process and multithreaded workloads.</p>
+            <p class="links">
+              <a href="https://github.com/Snehgal/SimpleLoader">SimpleLoader</a>
+              <a href="https://github.com/Snehgal/SmartLoader">SmartLoader</a>
+              <a href="https://github.com/Snehgal/SimpleMultithreader">SimpleMultithreader</a>
+              <a href="https://github.com/Snehgal/Scheduler-Shell">SchedulerShell</a>
+              <a href="https://github.com/Snehgal/SimpleShell">SimpleShell</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="row project">
+          <p class="when">May 2024 – Jun 2025</p>
+          <div>
+            <h2 class="row-title"><a href="https://github.com/Snehgal/SurveySync">Feedback Collection Tool</a></h2>
+            <p class="stack">Arduino · Node.js · Express · MongoDB · WebSocket · advised by Dr. Rahul Gupta</p>
+            <p>Arduino-based devices that let students send yes/no responses or call for help during
+              in-person lab sessions. Syncs 4+ devices in real time over WebSockets, and the design
+              scales to 100+ devices at under 0.2&nbsp;ms latency. Communication delay was cut from
+              2&nbsp;ms to 0.1&nbsp;ms.</p>
+            <p class="links"><a href="https://github.com/Snehgal/SurveySync">Code</a></p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>© 2026 Chirag Sehgal · New Delhi</p>
+    <p><a href="./">Back to home</a></p>
+  </footer>
+</body>
+</html>
