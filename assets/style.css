@@ -188,6 +188,8 @@ p:last-child { margin-bottom: 0; }
   padding-block: clamp(2.5rem, 6vw, 4.5rem);
 }
 .section--single { grid-template-columns: minmax(0, 1fr); }
+/* a section without a title keeps its content in the text column */
+.section--untitled > .section-body { grid-column: 2; }
 
 /* rules sit inside the text column, not across the gutters */
 .section::before,
@@ -354,6 +356,7 @@ p:last-child { margin-bottom: 0; }
   .interests li:last-child { border-bottom: 0; }
   .interests p { max-width: var(--measure); }
   .section { grid-template-columns: minmax(0, 1fr); }
+  .section--untitled > .section-body { grid-column: auto; }
   .section-title { position: static; margin-bottom: .75rem; }
   .probe-grid { grid-template-columns: minmax(0, 1fr); }
   .probe-figure, .probe-controls { max-width: 26rem; }
