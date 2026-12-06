@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chirag Sehgal</title>
-  <meta name="description" content="Chirag Sehgal is a Computer Science undergraduate at IIIT-Delhi researching flow matching, test-time steering of frozen generators, and complex-valued neural networks.">
+  <meta name="description" content="Chirag Sehgal is a Computer Science undergraduate at IIIT-Delhi researching generative models, physically grounded 3D scene generation for robot learning, and efficient training with sparse subnetworks.">
   <meta property="og:title" content="Chirag Sehgal">
-  <meta property="og:description" content="Computer Science undergraduate at IIIT-Delhi researching flow matching, test-time steering of frozen generators, and complex-valued networks.">
+  <meta property="og:description" content="Computer Science undergraduate at IIIT-Delhi researching generative models, physically grounded scene generation, and efficient training.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://snehgal.github.io/">
   <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
@@ -28,7 +28,7 @@
           <li><a href="#publications">Papers</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="projects.html">Projects</a></li>
-          <li><a href="Chirag_Sehgal_CV.pdf">CV</a></li>
+          <li><a href="Chirag_Sehgal_CV.pdf" target="_blank" rel="noopener">CV</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -37,49 +37,41 @@
 
   <main id="main">
     <section class="hero wrap" aria-labelledby="intro-title">
-      <div class="hero-text">
-        <h1 id="intro-title">Chirag Sehgal</h1>
-        <p class="lede">
-          I am a final-year Computer Science undergraduate at IIIT-Delhi working on
-          generative models: how they transport probability mass while sampling, and how
-          a frozen model can be steered at inference time instead of being retrained.
-        </p>
-        <p class="lede-sub">
-          Most recently I was a research intern at Adobe’s Media and Data Science
-          Research lab (MDSR), where that work became an AAAI&nbsp;2027 paper.
-        </p>
+      <h1 id="intro-title">Chirag Sehgal</h1>
+      <p class="lede">
+        I am a final-year Computer Science undergraduate at IIIT-Delhi. I work on generative
+        models, from what happens inside them while they sample to generating physically
+        grounded 3D scenes, and on making deep networks cheaper to train.
+      </p>
+      <p class="lede-sub">
+        Most recently I was a research intern at Adobe’s Media and Data Science Research lab
+        (MDSR), where my research was published at AAAI&nbsp;2027.
+      </p>
 
-        <h2 class="interests-title">Research interests</h2>
-        <ol class="interests">
-          <li>
-            <h3>Dynamics of generative models</h3>
-            <p>Flow matching and diffusion viewed as transport: posterior moments along the
-              probability path, target drift, and the point at which a trajectory commits to a mode.</p>
-          </li>
-          <li>
-            <h3>Test-time steering</h3>
-            <p>Improving frozen vision-language generators at inference time without retraining
-              them, using adversarial perturbations as a steering signal optimised with
-              reinforcement learning.</p>
-          </li>
-          <li>
-            <h3>Complex-valued representations</h3>
-            <p>Complex-valued networks and phase–amplitude encodings for vision, especially
-              synthetic-aperture sonar, where the raw data is complex and phase holds information
-              that magnitude-only models discard.</p>
-          </li>
-        </ol>
-      </div>
-
-      <figure class="hero-figure">
-        <canvas id="flow" role="img" tabindex="0"
-          aria-label="Animation: particles flow from a Gaussian at the centre to eight clusters arranged in a ring, changing colour once each one has committed to a cluster. Click or press Enter to draw a new sample."></canvas>
-        <figcaption>
-          Flow-matching paths from 𝒩(0,&thinsp;I) to an eight-mode mixture under the exact
-          closed-form marginal velocity. A path changes colour once its most likely mode reaches
-          posterior probability 0.9. Click to resample.
-        </figcaption>
-      </figure>
+      <h2 class="interests-title">Current research interests</h2>
+      <ol class="interests">
+        <li>
+          <h3>Dynamics of generative models</h3>
+          <p>Understanding what happens inside flow-matching and diffusion models while they
+            sample, and using that to make generation more predictable and easier to control.</p>
+        </li>
+        <li>
+          <h3>Causal synthetic scene generation</h3>
+          <p>Turning diagrams and sketches into working 3D scenes that move and respond to
+            physics, with cause and effect built in rather than just appearance. Scenes like these
+            can become cheap, controllable simulation environments for training and evaluating
+            robot policies, with variation in the physics a robot has to reason about, not only in
+            textures and lighting.</p>
+        </li>
+        <li>
+          <h3>Efficient training through sparse subnetworks</h3>
+          <p>The lottery ticket hypothesis says a dense network contains sparse subnetworks
+            that, trained from their original initialisation, match the full model. Finding them
+            usually takes repeated rounds of training, pruning and rewinding. I am interested in
+            identifying these subnetworks early and cheaply, so sparsity speeds up training and
+            cuts its memory footprint instead of only shrinking the final model.</p>
+        </li>
+      </ol>
     </section>
 
     <section id="publications" class="section wrap" aria-labelledby="pub-title">
@@ -121,17 +113,6 @@
         </article>
 
         <article class="row">
-          <p class="when">May 2025 – May 2026</p>
-          <div>
-            <h3 class="row-title">ML Research Intern, IIIT-Delhi</h3>
-            <p class="with">Advisor: Dr. Anubha Gupta</p>
-            <p>Benchmarked complex-valued against real-valued CNNs on CIFAR-10 and FashionMNIST,
-              with up to 95.70% test accuracy. Designed custom complex encodings and extended the
-              framework to sonar image segmentation on a SegFormer backbone.</p>
-          </div>
-        </article>
-
-        <article class="row">
           <p class="when">Sep 2025 – May 2026</p>
           <div>
             <h3 class="row-title">ML Engineer Intern, <a href="https://www.edmo.education/">Edmo</a></h3>
@@ -152,15 +133,6 @@
           </div>
         </article>
 
-        <article class="row">
-          <p class="when">Jun – Jul 2024</p>
-          <div>
-            <h3 class="row-title">Research Associate, Federation of Indian Industry</h3>
-            <p class="with">Advisor: Dr. Shailendra Vyas</p>
-            <p>Policy research on sustainable climate practice and government schemes for
-              MSMEs and startups. Wrote four issue briefs and ran the weekly research meetings.</p>
-          </div>
-        </article>
       </div>
     </section>
 
@@ -213,7 +185,7 @@
               <span aria-hidden="true">·</span>
               <a href="https://github.com/Snehgal">GitHub</a>
               <span aria-hidden="true">·</span>
-              <a href="Chirag_Sehgal_CV.pdf">CV (PDF)</a>
+              <a href="Chirag_Sehgal_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
             </dd>
           </div>
         </dl>
@@ -226,6 +198,5 @@
     <p>Updated December 2026</p>
   </footer>
 
-  <script src="assets/flow.js" defer></script>
 </body>
 </html>
