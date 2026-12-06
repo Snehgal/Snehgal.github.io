@@ -109,38 +109,6 @@
       </div>
     </section>
 
-    <section id="probe" class="section section--untitled wrap" aria-label="Attention illustration">
-      <div class="section-body probe">
-        <p class="probe-intro">A vision transformer cuts an image into small square patches, and
-          each patch can draw on any other patch. Which ones it draws on changes with depth: in
-          early layers mostly its close neighbours, in later layers patches further away, often
-          across the same object. Point at a patch to see where it looks, then move through
-          the layers.</p>
-
-        <div class="probe-grid">
-          <figure class="probe-figure">
-            <canvas id="probe-canvas" tabindex="0" role="img"
-              aria-label="A simple scene of a ball on a wooden ramp beside a blue block, divided into a 16 by 16 grid of patches. Brighter patches are the ones the selected patch attends to. Use the arrow keys to move the selected patch."></canvas>
-            <figcaption class="probe-note">A sketch, not a real result. These maps come from a
-              simple rule that copies the usual pattern; no trained model was run.</figcaption>
-          </figure>
-
-          <div class="probe-controls">
-            <p class="probe-label" id="probe-layer-label">
-              Layer <span id="probe-layer-out">1</span> of 12
-            </p>
-            <input type="range" id="probe-layer" min="1" max="12" step="1" value="9"
-              aria-label="Layer" aria-describedby="probe-layer-label">
-            <div class="probe-scale" aria-hidden="true"><span>nearby</span><span>whole object</span></div>
-
-            <p class="probe-readout">Selected patch: <span id="probe-query">the block</span></p>
-            <span class="visually-hidden" id="probe-announce" aria-live="polite"></span>
-            <button type="button" class="probe-play" id="probe-play">Play through the layers</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section id="experience" class="section wrap" aria-labelledby="exp-title">
       <h2 id="exp-title" class="section-title">Experience</h2>
       <div class="section-body">
@@ -244,6 +212,5 @@
     <p>Updated December 2026</p>
   </footer>
 
-  <script src="assets/probe.js" defer></script>
 </body>
 </html>
